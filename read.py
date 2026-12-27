@@ -135,7 +135,7 @@ def main():
         print('LOOK', n)
     if o.dart:  # the list inside the app, for a phone that is offline the first time
         body = json.dumps({'v': 1, 'sites': rules['sites'], 'packs': packs}, ensure_ascii=False, indent=1)
-        open(o.dart, 'w', encoding='utf8').write(f"/// Made by tool/packs/read.py --dart, not by hand.\nconst seed = r'''\n{body}\n''';\n")
+        open(o.dart, 'w', encoding='utf8').write(f"/// Made by read.py --dart of the packages repo, not by hand (docs/packs.md).\nconst seed = r'''\n{body}\n''';\n")
     if o.notes:
         open(o.notes, 'w', encoding='utf8').writelines(n + '\n' for n in notes)
 
