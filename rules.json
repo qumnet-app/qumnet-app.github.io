@@ -1,0 +1,457 @@
+{
+ "sites": {
+  "GOMO": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+  "AIS": "https://www.ais.th/consumers/package/addon/internet",
+  "True": "https://package.true.th/th/package/UaC4F?brand=True",
+  "NT": "https://www.mybynt.com/th/"
+ },
+ "pages": {
+  "gomo": {
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "watch": "\\|([\\d,]+) บาท\\|(ต่อปี|ต่อเดือน)\\|(?:เน็ตรวม\\|)?(?:เน็ต 5G เต็มสปีด\\|)?(\\d+GB)",
+   "known": [
+    "1,399 ต่อปี 200GB",
+    "199 ต่อปี 25GB",
+    "2,799 ต่อปี 100GB",
+    "299 ต่อเดือน 60GB",
+    "3,799 ต่อปี 100GB",
+    "699 ต่อปี 110GB",
+    "99 ต่อปี 10GB",
+    "999 ต่อปี 150GB"
+   ]
+  },
+  "ais": {
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "watch": "\\|([\\d.]+[GM]B|เร็ว \\d+Mbps)\\|[^|]*\\|(?:[^|]*\\|){0,2}?ราคารวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|[\\d,]+\\|บาท\\|30\\|วัน",
+   "known": [
+    "1.25GB 223.63",
+    "10GB 658.05",
+    "150GB 1,015.43",
+    "150MB 16.05",
+    "15GB 694.43",
+    "2.5GB 277.13",
+    "20GB 747.93",
+    "3.5GB 448.33",
+    "300MB 24.61",
+    "30GB 337.05",
+    "7GB 540.35",
+    "800MB 28.89",
+    "90GB 673.03",
+    "เร็ว 10Mbps 1,177",
+    "เร็ว 1Mbps 374.50",
+    "เร็ว 2Mbps 481.50",
+    "เร็ว 4Mbps 695.50",
+    "เร็ว 6Mbps 909.50"
+   ]
+  },
+  "true": {
+   "url": "https://package.true.th/th/package/UaC4F?brand=True",
+   "watch": "\\|([^|]*)\\|(?:\\d[\\d.]*\\|GB|Unlimited)\\|30\\|วัน\\|([\\d,]+)\\|บาท",
+   "known": [
+    "Up2U เน็ต 10GB 30วัน ฟรีคูปองแมคโดนัลด์ 200บาท 200",
+    "เน็ต 20Mbps 50GB (FUP384Kbps) 30วัน 329",
+    "เน็ตเต็มสปีด 100GB 30 วัน 399",
+    "เน็ตไม่อั้น 499"
+   ]
+  },
+  "true-sim-6": {
+   "url": "https://store.true.th/sims/prepaid-1/simnet?family=Propo19"
+  },
+  "true-sim-12": {
+   "url": "https://store.true.th/sims/prepaid-1/simnet?family=0203830"
+  },
+  "nt-100": {
+   "url": "https://www.mybynt.com/th/PrePay.php?package=542_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-100-GB",
+   "pictures": "(\\.\\./upload_file/package/[^\"\\']+\\.(?:png|jpe?g|webp))"
+  },
+  "nt-50": {
+   "url": "https://www.mybynt.com/th/PrePay.php?package=501_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-50-GB",
+   "pictures": "(\\.\\./upload_file/package/[^\"\\']+\\.(?:png|jpe?g|webp))"
+  }
+ },
+ "packs": [
+  {
+   "id": "gomo-10",
+   "by": "GOMO",
+   "gb": 10,
+   "days": 365,
+   "price": 99,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|10GB\\|"
+  },
+  {
+   "id": "gomo-25",
+   "by": "GOMO",
+   "gb": 25,
+   "days": 365,
+   "price": 199,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|25GB\\|"
+  },
+  {
+   "id": "gomo-110",
+   "by": "GOMO",
+   "gb": 110,
+   "days": 365,
+   "price": 699,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|110GB\\|"
+  },
+  {
+   "id": "gomo-150",
+   "by": "GOMO",
+   "gb": 150,
+   "days": 365,
+   "price": 999,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|150GB\\|"
+  },
+  {
+   "id": "gomo-200",
+   "by": "GOMO",
+   "gb": 200,
+   "days": 365,
+   "price": 1399,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=noexpired",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|200GB\\|"
+  },
+  {
+   "id": "gomo-more-10",
+   "by": "GOMO",
+   "gb": 100,
+   "days": 365,
+   "price": 2799,
+   "monthly": true,
+   "mbps": 10,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=go-more",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|100GB/เดือน\\|\\(ที่ความเร็วสูงสุด 10 Mbps\\)"
+  },
+  {
+   "id": "gomo-more-20",
+   "by": "GOMO",
+   "gb": 100,
+   "days": 365,
+   "price": 3799,
+   "monthly": true,
+   "mbps": 20,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=go-more",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อปี\\|เน็ต 5G เต็มสปีด\\|100GB/เดือน\\|\\(ที่ความเร็วสูงสุด 20 Mbps\\)"
+  },
+  {
+   "id": "gomo-month",
+   "by": "GOMO",
+   "gb": 60,
+   "days": 30,
+   "price": 299,
+   "mbps": 10,
+   "new": true,
+   "url": "https://www.ais.th/consumers/package/exclusive-plan/gomo/package?main-package=monthly",
+   "read": "2026-12-27",
+   "page": "gomo",
+   "find": "\\|([\\d,]+) บาท\\|ต่อเดือน\\|เน็ตรวม\\|60GB\\|"
+  },
+  {
+   "id": "ais-0.8",
+   "by": "AIS",
+   "gb": 0.8,
+   "days": 30,
+   "price": 28.89,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|800MB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7573\\*"
+  },
+  {
+   "id": "ais-1.25",
+   "by": "AIS",
+   "gb": 1.25,
+   "days": 30,
+   "price": 223.63,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|1\\.25GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7574\\*"
+  },
+  {
+   "id": "ais-2.5",
+   "by": "AIS",
+   "gb": 2.5,
+   "days": 30,
+   "price": 277.13,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|2\\.5GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7575\\*"
+  },
+  {
+   "id": "ais-3.5",
+   "by": "AIS",
+   "gb": 3.5,
+   "days": 30,
+   "price": 448.33,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|3\\.5GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7576\\*"
+  },
+  {
+   "id": "ais-7",
+   "by": "AIS",
+   "gb": 7,
+   "days": 30,
+   "price": 540.35,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|7GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7577\\*"
+  },
+  {
+   "id": "ais-15",
+   "by": "AIS",
+   "gb": 15,
+   "days": 30,
+   "price": 694.43,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|15GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7579\\*"
+  },
+  {
+   "id": "ais-20",
+   "by": "AIS",
+   "gb": 20,
+   "days": 30,
+   "price": 747.93,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|20GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7580\\*"
+  },
+  {
+   "id": "ais-10",
+   "by": "AIS",
+   "gb": 10,
+   "days": 30,
+   "price": 426.93,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "ปริมาณ 10GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7589\\*"
+  },
+  {
+   "id": "ais-free-4",
+   "by": "AIS",
+   "days": 30,
+   "price": 695.5,
+   "mbps": 4,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|เร็ว 4Mbps\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7155\\*"
+  },
+  {
+   "id": "ais-free-6",
+   "by": "AIS",
+   "days": 30,
+   "price": 909.5,
+   "mbps": 6,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|เร็ว 6Mbps\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7211\\*"
+  },
+  {
+   "id": "ais-free-10",
+   "by": "AIS",
+   "days": 30,
+   "price": 1177,
+   "mbps": 10,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "\\|เร็ว 10Mbps\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7389\\*"
+  },
+  {
+   "id": "ais-50",
+   "by": "AIS",
+   "gb": 50,
+   "days": 30,
+   "price": 352.03,
+   "mbps": 15,
+   "url": "https://www.ais.th/consumers/package/addon/internet",
+   "read": "2026-12-27",
+   "page": "ais",
+   "find": "จำนวน 45GB\\|(?:(?!\\*777\\*).)*?ราคา(?:นี้)?รวมภาษีฯ? เป็น ([\\d,.]+) บาท\\|(?:(?!\\*777\\*).)*?\\|30\\|วัน\\|(?:(?!\\*777\\*).)*?\\*777\\*7116\\*"
+  },
+  {
+   "id": "true-50",
+   "by": "True",
+   "gb": 50,
+   "days": 30,
+   "price": 352.03,
+   "mbps": 20,
+   "url": "https://package.true.th/th/package/UaC4F/recommended/IPK_DS_OC_N20M50G384_30D",
+   "read": "2026-12-27",
+   "page": "true",
+   "find": "\\|เน็ต 20Mbps 50GB [^|]*\\|50\\|GB\\|30\\|วัน\\|([\\d,.]+)\\|บาท\\|ไม่รวมภาษี",
+   "vat": 1.07
+  },
+  {
+   "id": "true-100",
+   "by": "True",
+   "gb": 100,
+   "days": 30,
+   "price": 426.93,
+   "url": "https://package.true.th/th/package/UaC4F/recommended/IPK_DB_OC_S100G399_30D",
+   "read": "2026-12-27",
+   "page": "true",
+   "find": "\\|เน็ตเต็มสปีด 100GB 30 วัน\\|100\\|GB\\|30\\|วัน\\|([\\d,.]+)\\|บาท\\|ไม่รวมภาษี",
+   "vat": 1.07
+  },
+  {
+   "id": "true-free-20",
+   "by": "True",
+   "days": 30,
+   "price": 533.93,
+   "mbps": 20,
+   "url": "https://package.true.th/th/package/UaC4F/recommended/IPK_DS_OC_FIX20M499_30D",
+   "read": "2026-12-27",
+   "page": "true",
+   "find": "\\|เน็ตไม่อั้นไม่ลดสปีด 20Mbps\\|[^|]*\\|Unlimited\\|30\\|วัน\\|([\\d,.]+)\\|บาท\\|ไม่รวมภาษี",
+   "vat": 1.07
+  },
+  {
+   "id": "true-sim-6",
+   "by": "True",
+   "gb": 100,
+   "days": 180,
+   "price": 1450,
+   "monthly": true,
+   "mbps": 15,
+   "new": true,
+   "url": "https://store.true.th/sims/prepaid-1/simnet?family=Propo19",
+   "read": "2026-12-27",
+   "page": "true-sim-6",
+   "find": "15 ?Mbps(?: ความเร็ว)? 100 ?GB(?:[^|]*\\|){1,16}?([\\d,]+)\\|บาท\\|รวม VAT"
+  },
+  {
+   "id": "true-sim-12",
+   "by": "True",
+   "gb": 100,
+   "days": 365,
+   "price": 2750,
+   "monthly": true,
+   "mbps": 15,
+   "new": true,
+   "url": "https://store.true.th/sims/prepaid-1/simnet?family=0203830",
+   "read": "2026-12-27",
+   "page": "true-sim-12",
+   "find": "15 ?Mbps(?: ความเร็ว)? 100 ?GB(?:[^|]*\\|){1,16}?([\\d,]+)\\|บาท\\|รวม VAT"
+  },
+  {
+   "id": "nt-50-90",
+   "by": "NT",
+   "gb": 50,
+   "days": 90,
+   "price": 599,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=501_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-50-GB",
+   "read": "2026-12-27",
+   "page": "nt-50",
+   "picture": "2ab26c996a9a2a35"
+  },
+  {
+   "id": "nt-50-180",
+   "by": "NT",
+   "gb": 50,
+   "days": 180,
+   "price": 1199,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=501_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-50-GB",
+   "read": "2026-12-27",
+   "page": "nt-50",
+   "picture": "2ab26c996a9a2a35"
+  },
+  {
+   "id": "nt-50-365",
+   "by": "NT",
+   "gb": 50,
+   "days": 365,
+   "price": 2299,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=501_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-50-GB",
+   "read": "2026-12-27",
+   "page": "nt-50",
+   "picture": "2ab26c996a9a2a35"
+  },
+  {
+   "id": "nt-100-90",
+   "by": "NT",
+   "gb": 100,
+   "days": 90,
+   "price": 799,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=542_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-100-GB",
+   "read": "2026-12-27",
+   "page": "nt-100",
+   "picture": "bd2601ddbba66861"
+  },
+  {
+   "id": "nt-100-180",
+   "by": "NT",
+   "gb": 100,
+   "days": 180,
+   "price": 1399,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=542_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-100-GB",
+   "read": "2026-12-27",
+   "page": "nt-100",
+   "picture": "bd2601ddbba66861"
+  },
+  {
+   "id": "nt-100-365",
+   "by": "NT",
+   "gb": 100,
+   "days": 365,
+   "price": 2499,
+   "monthly": true,
+   "mbps": 20,
+   "until": "2027-03-31",
+   "url": "https://www.mybynt.com/th/PrePay.php?package=542_my-%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%99-100-GB",
+   "read": "2026-12-27",
+   "page": "nt-100",
+   "picture": "bd2601ddbba66861"
+  }
+ ]
+}
