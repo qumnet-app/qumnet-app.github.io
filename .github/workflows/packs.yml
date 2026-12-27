@@ -51,3 +51,5 @@ jobs:
     steps:
       - id: go
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: What a phone gets
+        run: curl -fsS --retry 5 --retry-all-errors "${{ steps.go.outputs.page_url }}packs.json?$GITHUB_RUN_ID" | python3 -c "import json,sys;p=json.load(sys.stdin)['packs'];print(len(p),'packages, newest price read on',max(x['read'] for x in p))"
